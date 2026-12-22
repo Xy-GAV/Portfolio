@@ -119,6 +119,14 @@ div.littleImage .RandomImage{
     gap: 1rem;
     overflow-y: auto;
     scroll-behavior: smooth;
+    transition-property: opacity;
+    transition-duration: .5s;
+    transition-timing-function: cubic-bezier();
+    opacity: .6;
+}
+
+.carousel:hover{
+    opacity: 1;
 }
 
 .carousel::-webkit-scrollbar{
